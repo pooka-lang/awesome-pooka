@@ -89,6 +89,7 @@ A curated list of libraries, tools, and things to read for [Pooka](https://pooka
 - [Parsie](https://hex.pm/packages/parsie) — Generate parsers and syntax trees from a TOML grammar.
 - [Plurally](https://hex.pm/packages/plurally) — Pluralisation, singularisation, and naming conventions.
 - [Setup Pooka](https://github.com/peregrinefinch/setup-pooka) — Install Pooka in GitHub Actions.
+- [Wasp](https://hex.pm/packages/wasp) — Build WebAssembly 3.0 modules as text or binary.
 
 ## Editors
 
