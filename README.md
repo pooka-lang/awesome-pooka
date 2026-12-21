@@ -81,6 +81,7 @@ A curated list of libraries, tools, and things to read for [Pooka](https://pooka
 - [Clay](https://hex.pm/packages/clay) — Build C11 source from a typed syntax tree.
 - [Comma](https://hex.pm/packages/comma) — Read and write CSV.
 - [Crayons](https://hex.pm/packages/crayons) — Terminal colours that respect terminal settings.
+- [Cube](https://hex.pm/packages/cube) — Build QBE intermediate language for native code.
 - [Curtain](https://hex.pm/packages/curtain) — Watch directories and report settled file changes.
 - [Envolve](https://hex.pm/packages/envolve) — Read typed environment variables and dotenv files.
 - [Errie](https://github.com/peregrinefinch/errie) — Render source diagnostics with labels, carets, and notes.
