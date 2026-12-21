@@ -78,13 +78,14 @@ A curated list of libraries, tools, and things to read for [Pooka](https://pooka
 
 - [Arglet](https://hex.pm/packages/arglet) — Parse command-line arguments.
 - [Aster](https://hex.pm/packages/aster) — Build Erlang abstract forms and compile them to BEAM.
+- [Clay](https://hex.pm/packages/clay) — Build C11 source from a typed syntax tree.
 - [Comma](https://hex.pm/packages/comma) — Read and write CSV.
 - [Crayons](https://hex.pm/packages/crayons) — Terminal colours that respect terminal settings.
 - [Curtain](https://hex.pm/packages/curtain) — Watch directories and report settled file changes.
 - [Envolve](https://hex.pm/packages/envolve) — Read typed environment variables and dotenv files.
 - [Errie](https://github.com/peregrinefinch/errie) — Render source diagnostics with labels, carets, and notes.
-- [Plurally](https://hex.pm/packages/plurally) — Pluralisation, singularisation, and naming conventions.
 - [Lexie](https://hex.pm/packages/lexie) — Generate lexers from a TOML grammar.
+- [Plurally](https://hex.pm/packages/plurally) — Pluralisation, singularisation, and naming conventions.
 - [Setup Pooka](https://github.com/peregrinefinch/setup-pooka) — Install Pooka in GitHub Actions.
 
 ## Editors
