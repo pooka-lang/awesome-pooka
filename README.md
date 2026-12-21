@@ -86,6 +86,7 @@ A curated list of libraries, tools, and things to read for [Pooka](https://pooka
 - [Envolve](https://hex.pm/packages/envolve) — Read typed environment variables and dotenv files.
 - [Errie](https://github.com/peregrinefinch/errie) — Render source diagnostics with labels, carets, and notes.
 - [Lexie](https://hex.pm/packages/lexie) — Generate lexers from a TOML grammar.
+- [Parsie](https://hex.pm/packages/parsie) — Generate parsers and syntax trees from a TOML grammar.
 - [Plurally](https://hex.pm/packages/plurally) — Pluralisation, singularisation, and naming conventions.
 - [Setup Pooka](https://github.com/peregrinefinch/setup-pooka) — Install Pooka in GitHub Actions.
 
